@@ -1,0 +1,221 @@
+
+# ==========================================
+# Environment files and secrets
+# ==========================================
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# ==========================================
+# IDEs and editors
+# ==========================================
+
+# Android Studio / IntelliJ
+.idea/
+**/.idea/
+
+# VS Code
+.vscode/
+**/.vscode/
+
+# Fleet
+.fleet/
+**/.fleet/
+
+# Cursor
+.cursor/
+**/.cursor/
+
+# Eclipse
+.project
+.classpath
+.settings/
+
+# Sublime Text
+*.sublime-workspace
+*.sublime-project
+
+# Vim
+*.swp
+*.swo
+*.swn
+*.un~
+
+# Emacs
+*~
+\#*\#
+
+# ==========================================
+# AI coding agents
+# ==========================================
+
+# Claude Code
+.claude/
+**/.claude/
+
+# Cursor
+.cursor/
+**/.cursor/
+
+# OpenAI Codex
+.codex/
+**/.codex/
+
+# GitHub Copilot
+.copilot/
+**/.copilot/
+
+# Windsurf
+.windsurf/
+**/.windsurf/
+
+# Trae
+.trae/
+**/.trae/
+
+# Continue
+.continue/
+**/.continue/
+
+# Gemini CLI
+.gemini/
+**/.gemini/
+
+# Aider
+.aider*
+**/.aider*
+
+# Local agent instructions
+AGENTS.local.md
+**/AGENTS.local.md
+CLAUDE.local.md
+**/CLAUDE.local.md
+GEMINI.local.md
+**/GEMINI.local.md
+
+# Agent memory and context
+.agent/
+**/.agent/
+.agents/
+**/.agents/
+.agent-memory/
+**/.agent-memory/
+.agent-cache/
+**/.agent-cache/
+.agent-context/
+**/.agent-context/
+
+# Agent logs and sessions
+.agent-logs/
+**/.agent-logs/
+.agent-history/
+**/.agent-history/
+.agent-sessions/
+**/.agent-sessions/
+*.agent.log
+*.session.json
+
+# MCP local configuration
+.mcp.local.json
+**/.mcp.local.json
+mcp.local.json
+**/mcp.local.json
+
+# Agent temporary files
+.agent-tmp/
+**/.agent-tmp/
+.agent-workspace/
+**/.agent-workspace/
+.agent-output/
+**/.agent-output/
+.agent-tasks/
+**/.agent-tasks/
+
+# ==========================================
+# Flutter generated directories
+# ==========================================
+.dart_tool/
+**/.dart_tool/
+
+.flutter-plugins
+**/.flutter-plugins
+
+.flutter-plugins-dependencies
+**/.flutter-plugins-dependencies
+
+# Flutter build output
+build/
+**/build/
+
+# Flutter IDE metadata
+.flutter-idea/
+**/.flutter-idea/
+
+# ==========================================
+# Dart generated files
+# ==========================================
+*.g.dart
+*.freezed.dart
+*.mocks.dart
+
+# ==========================================
+# Android build artifacts
+# ==========================================
+android/.gradle/
+android/**/.gradle/
+android/local.properties
+android/key.properties
+android/app/debug/
+android/app/profile/
+android/app/release/
+
+# ==========================================
+# iOS build artifacts
+# ==========================================
+ios/Pods/
+ios/.symlinks/
+ios/Flutter/.last_build_id
+ios/Flutter/ephemeral/
+ios/Flutter/Generated.xcconfig
+ios/Flutter/flutter_export_environment.sh
+
+# Xcode
+DerivedData/
+**/DerivedData/
+*.xcuserstate
+*.mode1v3
+*.mode2v3
+*.perspectivev3
+xcuserdata/
+**/xcuserdata/
+
+# ==========================================
+# macOS generated files
+# ==========================================
+.DS_Store
+**/.DS_Store
+
+# ==========================================
+# Windows generated files
+# ==========================================
+Thumbs.db
+desktop.ini
+
+# ==========================================
+# Temporary files and logs
+# ==========================================
+*.tmp
+*.temp
+*.log
+
+# ==========================================
+# Package manager caches
+# ==========================================
+.pub-cache/
+**/.pub-cache/
+.pub/
+**/.pub/
+
